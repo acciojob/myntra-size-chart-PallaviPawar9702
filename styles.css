@@ -1,2 +1,24 @@
 
 /* Your CSS Code here. */
+table{
+	border: 1px solid black;
+	border-collapse: collapse;
+	margin: 20px auto;
+	text-align: left;
+}
+th, td{
+	border: 1px solid black;
+	padding: 10px 20px;
+}
+#row-1{
+	background-color: #FEF2A0;
+}
+#row-2{
+	background-color: #F3CD97;
+}
+#row-3{
+	background-color: #E98B50;
+}
+#row-4{
+	background-color: #BC4F4F;
+}
